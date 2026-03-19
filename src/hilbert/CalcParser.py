@@ -75,7 +75,7 @@ class CalcParser(Parser):
 
     @_('NUMBER')
     def expr(self, p):
-        return int(p.NUMBER)
+        return float(p.NUMBER)
 
     @_('CONSTANT')
     def expr(self, p):
