@@ -8,12 +8,7 @@ def call(output):
 
     if ("*" in output):
         def func(s):
-            if len(s) == 1:
-                return s
-            elif ("^" in output):
-                return "(%s)" % s
-            else:
-                return s
+            pass
         chars = list(map(func, output.split("*")))
         output = "".join(chars)
 
