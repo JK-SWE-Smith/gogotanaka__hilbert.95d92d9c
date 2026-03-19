@@ -26,7 +26,7 @@ class CalcParser(Parser):
 
     @_('VAR "=" expr')
     def statement(self, p):
-        self.env.setVar(p.VAR, p.expr)
+        self.env.setVar(p.expr, p.VAR)
 
     @_('FUNC_VAR "(" expr ")" "=" expr')
     def statement(self, p):
