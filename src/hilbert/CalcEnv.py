@@ -18,4 +18,4 @@ class CalcEnv():
         return self.funcs_table[var]
 
     def setFunc(self, var, func_hash):
-        self.funcs_table[var] = func_hash
+        self.funcs_table[func_hash] = var
