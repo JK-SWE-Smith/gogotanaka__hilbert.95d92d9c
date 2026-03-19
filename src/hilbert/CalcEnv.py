@@ -6,10 +6,8 @@ class CalcEnv():
         self.funcs_table = { }
 
     def getVar(self, var):
-        try:
-            return self.vars_table[var]
-        except LookupError:
-            return Symbol(var)
+        """TODO: Implement this function"""
+        return self.vars_table[var]
 
     def setVar(self, var, val):
         self.vars_table[var] = val
