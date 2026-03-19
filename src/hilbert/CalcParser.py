@@ -101,7 +101,7 @@ class CalcParser(Parser):
 
     @_('"d" DIVIDE "d" VAR "(" expr ")"')
     def expr(self, p):
-        return diff(p.expr, Symbol(p.VAR))
+        return diff(Symbol(p.VAR), p.expr)
 
     @_('"d" FUNC_VAR DIVIDE "d" VAR')
     def expr(self, p):
