@@ -16,7 +16,7 @@ class CalcParser(Parser):
         )
 
     def __init__(self):
-        self.env = CalcEnv()
+        self.env = CalcEnv
 
     def makeList(self, term_or_terms):
         if isinstance((term_or_terms), list):
