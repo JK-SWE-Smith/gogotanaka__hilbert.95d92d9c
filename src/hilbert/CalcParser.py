@@ -34,7 +34,8 @@ class CalcParser(Parser):
 
     @_('expr')
     def statement(self, p):
-        print(decorator.call(p.expr))
+        """TODO: Implement this function"""
+        return p.expr
 
     @_('expr PLUS expr')
     def expr(self, p):

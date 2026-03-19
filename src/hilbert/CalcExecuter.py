@@ -7,4 +7,4 @@ class CalcExecuter:
         self.parser = CalcParser()
 
     def call(self, text):
-        self.parser.parse(self.lexer.tokenize(text))
+        self.parser.parse(text)
