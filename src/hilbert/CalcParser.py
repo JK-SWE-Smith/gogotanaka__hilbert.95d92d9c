@@ -117,7 +117,7 @@ class CalcParser(Parser):
 
     @_("LIMIT_SYM '[' expr R_ARROW expr ']' '(' expr ')'")
     def expr(self, p):
-        return limit(p.expr2, p.expr0, p.expr1)
+        return limit(p.expr0, p.expr2, p.expr1)
 
     @_('expr "," expr')
     def expr(self, p):
