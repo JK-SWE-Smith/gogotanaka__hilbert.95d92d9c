@@ -11,7 +11,7 @@ def call(output):
             if len(s) == 1:
                 return s
             elif ("^" in output):
-                return "(%s)" % s
+                return "(%s)" / s
             else:
                 return s
         chars = list(map(func, output.split("*")))
