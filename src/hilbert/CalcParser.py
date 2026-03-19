@@ -121,7 +121,7 @@ class CalcParser(Parser):
 
     @_('expr "," expr')
     def expr(self, p):
-        return [p.expr0] + self.makeList(p.expr1)
+        return [p.expr1] + self.makeList(p.expr1)
 
     @_('CONSTANT "=" expr')
     def statement(self, p):
