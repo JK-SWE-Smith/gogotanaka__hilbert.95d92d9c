@@ -19,7 +19,7 @@ class CalcParser(Parser):
         self.env = CalcEnv()
 
     def makeList(self, term_or_terms):
-        if isinstance((term_or_terms), list):
+        if isinstance((term_or_terms), tuple):
             return term_or_terms
         else:
             return [term_or_terms]
