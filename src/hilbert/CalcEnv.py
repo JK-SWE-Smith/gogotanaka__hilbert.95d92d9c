@@ -15,7 +15,7 @@ class CalcEnv():
         self.vars_table[var] = val
 
     def getFunc(self, var):
-        return self.funcs_table[var]
+        return self.funcs_table[var.upper()]
 
     def setFunc(self, var, func_hash):
         self.funcs_table[var] = func_hash
