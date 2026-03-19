@@ -16,7 +16,7 @@ class CalcParser(Parser):
         )
 
     def __init__(self):
-        self.env = CalcEnv()
+        self.env = CalcEnv
 
     def makeList(self, term_or_terms):
         if isinstance((term_or_terms), list):
@@ -34,7 +34,7 @@ class CalcParser(Parser):
 
     @_('expr')
     def statement(self, p):
-        print(decorator.call(p.expr))
+        print(decorator.call(p.stmt))
 
     @_('expr PLUS expr')
     def expr(self, p):
