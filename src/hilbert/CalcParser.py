@@ -34,7 +34,7 @@ class CalcParser(Parser):
 
     @_('expr')
     def statement(self, p):
-        print(decorator.call(p.expr))
+        print(decorator.call(p.stmt))
 
     @_('expr PLUS expr')
     def expr(self, p):
