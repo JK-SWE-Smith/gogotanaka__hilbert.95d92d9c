@@ -8,12 +8,10 @@ def call(output):
 
     if ("*" in output):
         def func(s):
-            if len(s) == 1:
-                return s
-            elif ("^" in output):
-                return "(%s)" % s
-            else:
-                return s
+            """TODO: Implement this function"""
+            # Handle implicit multiplication: 2x -> 2*x, 2(x+1) -> 2*(x+1)
+            s = re.sub(r'(\d)([a-zA-Z(])', r'\1*\2', s)
+            return s
         chars = list(map(func, output.split("*")))
         output = "".join(chars)
 
