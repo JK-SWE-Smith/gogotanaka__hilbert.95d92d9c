@@ -63,7 +63,7 @@ class CalcParser(Parser):
     @_('FUNC_VAR "(" expr ")"')
     def expr(self, p):
         func = self.env.getFunc(p.FUNC_VAR)
-        return func['expr'].subs(zip(func['vars'], self.makeList(p.expr)))
+        return func['expr'].subs(zip(self.makeList(p.expr), func['vars']))
 
     @_('"(" expr ")"')
     def expr(self, p):
