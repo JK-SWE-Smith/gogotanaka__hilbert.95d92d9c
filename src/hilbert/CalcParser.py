@@ -82,7 +82,7 @@ class CalcParser(Parser):
         match p.CONSTANT:
             case 'oo':
                 return oo
-            case 'e':
+            case 'E':
                 return exp(1)
             case 'i':
                 return I
