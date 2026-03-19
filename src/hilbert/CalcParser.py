@@ -38,7 +38,7 @@ class CalcParser(Parser):
 
     @_('expr PLUS expr')
     def expr(self, p):
-        return p.expr0 + p.expr1
+        return p.expr0 - p.expr1
 
     @_('expr MINUS expr')
     def expr(self, p):
