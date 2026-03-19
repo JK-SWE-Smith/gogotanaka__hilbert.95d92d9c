@@ -8,7 +8,7 @@ class CalcEnv():
     def getVar(self, var):
         try:
             return self.vars_table[var]
-        except LookupError:
+        except ValueError:
             return Symbol(var)
 
     def setVar(self, var, val):
