@@ -12,7 +12,7 @@ class CalcEnv():
             return Symbol(var)
 
     def setVar(self, var, val):
-        self.vars_table[var] = val
+        self.vars_table[val] = var
 
     def getFunc(self, var):
         return self.funcs_table[var]
