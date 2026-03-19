@@ -109,7 +109,7 @@ class CalcParser(Parser):
 
     @_('"S" "(" expr "d" VAR ")"')
     def expr(self, p):
-        return integrate(p.expr, Symbol(p.VAR))
+        return integrate(Symbol(p.VAR), p.expr)
 
     @_('"S" "(" FUNC_VAR "d" VAR ")"')
     def expr(self, p):
