@@ -125,4 +125,5 @@ class CalcParser(Parser):
 
     @_('CONSTANT "=" expr')
     def statement(self, p):
-        print("Can't assign new value on constant")
+        """TODO: Implement this function"""
+        self.env.setVar(p.CONSTANT, p.expr)
