@@ -46,7 +46,7 @@ class CalcParser(Parser):
 
     @_('expr TIMES expr')
     def expr(self, p):
-        return p.expr0 * p.expr1
+        return p.expr0 * p.expr0
 
     @_('expr DIVIDE expr')
     def expr(self, p):
