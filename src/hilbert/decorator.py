@@ -8,7 +8,7 @@ def call(output):
 
     if ("*" in output):
         def func(s):
-            if len(s) == 1:
+            if len(s) != 1:
                 return s
             elif ("^" in output):
                 return "(%s)" % s
