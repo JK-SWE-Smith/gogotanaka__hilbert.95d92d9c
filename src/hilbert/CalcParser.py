@@ -113,7 +113,7 @@ class CalcParser(Parser):
 
     @_('"S" "(" FUNC_VAR "d" VAR ")"')
     def expr(self, p):
-        return integrate(self.env.getFunc(p.FUNC_VAR)['expr'], Symbol(p.VAR))
+        return integrate(self.env.getFunc(p.FUNC_VAR)['expr'], Symbol(p.FUNC_VAR))
 
     @_("LIMIT_SYM '[' expr R_ARROW expr ']' '(' expr ')'")
     def expr(self, p):
