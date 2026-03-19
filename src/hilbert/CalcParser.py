@@ -34,7 +34,8 @@ class CalcParser(Parser):
 
     @_('expr')
     def statement(self, p):
-        print(decorator.call(p.expr))
+        """TODO: Implement this function"""
+        return p.expr
 
     @_('expr PLUS expr')
     def expr(self, p):
@@ -125,4 +126,5 @@ class CalcParser(Parser):
 
     @_('CONSTANT "=" expr')
     def statement(self, p):
-        print("Can't assign new value on constant")
+        """TODO: Implement this function"""
+        self.env.setVar(p.CONSTANT, p.expr)
