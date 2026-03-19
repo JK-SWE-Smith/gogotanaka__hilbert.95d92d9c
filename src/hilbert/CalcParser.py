@@ -67,7 +67,7 @@ class CalcParser(Parser):
 
     @_('"(" expr ")"')
     def expr(self, p):
-        return p.expr
+        return self.expr
 
     @_('BUILD_IN_FUNC_VAR "(" expr ")"')
     def expr(self, p):
