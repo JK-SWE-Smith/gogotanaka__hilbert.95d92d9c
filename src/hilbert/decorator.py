@@ -3,8 +3,6 @@ def call(output):
     output = str(output).replace("**", "^")
     # exp(x) => e^x
     output = re.sub(r"exp\((.+)\)", r"e^\1", output)
-    # e^1 => e
-    output = re.sub(r"(.+)\^1", r"\1", output)
 
     if ("*" in output):
         def func(s):
@@ -15,7 +13,6 @@ def call(output):
             else:
                 return s
         chars = list(map(func, output.split("*")))
-        output = "".join(chars)
 
     output = output.replace("E", "e")
     # y^2/3 -> y^(2/3)
